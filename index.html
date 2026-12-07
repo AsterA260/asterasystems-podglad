@@ -73,6 +73,15 @@
   }
   .mode button[aria-pressed="true"]{ background:var(--gold); color:var(--bg); }
 
+  .header-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .language-link{
+    display:inline-flex;align-items:center;justify-content:center;min-height:36px;
+    padding:0 12px;border:1px solid var(--hair);border-radius:999px;
+    color:var(--ink);font-size:12px;font-weight:500;letter-spacing:.1em;text-decoration:none;
+  }
+  .language-link:hover{color:var(--gold)}
+  .language-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
   /* ═══ HERO ═══ */
   .hero{
     display:grid; grid-template-columns:minmax(300px,1fr) minmax(300px,1fr);
@@ -519,9 +528,12 @@
       <a data-goto="3">Kontakt</a>
     </nav>
 
-    <div class="mode" role="group" aria-label="Tryb dnia i nocy">
-      <button id="mDay" aria-pressed="true">☀ Dzień</button>
-      <button id="mNight" aria-pressed="false">☾ Noc</button>
+    <div class="header-controls">
+      <div class="mode" role="group" aria-label="Tryb dnia i nocy">
+        <button id="mDay" aria-pressed="true">☀ Dzień</button>
+        <button id="mNight" aria-pressed="false">☾ Noc</button>
+      </div>
+      <a class="language-link" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
     </div>
   </div>
 
